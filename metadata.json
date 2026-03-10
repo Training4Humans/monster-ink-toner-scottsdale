@@ -1,0 +1,7 @@
+{
+  "name": "Toner Guys - Local Printer & Supplies Experts",
+  "description": "A high-performance React application for Toner Guys, Austin's premier ink and toner dealership, featuring service scheduling, equipment leasing, and AI-powered supply assistance.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}

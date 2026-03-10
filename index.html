@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ink &amp; Toner Scottsdale | Scottsdale's Printer &amp; Supply Experts</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    // ─── BRAND COLOR OVERRIDE ─────────────────────────────────────────────────
+    // Change these hex values to match any new dealer's brand palette.
+    // Every component uses Tailwind's `blue-*` classes, so this one block
+    // re-skins the entire site with zero component changes required.
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            // Terracotta/copper palette — Ink & Toner Scottsdale
+            blue: {
+              50: '#fdf4f0',
+              100: '#fae3d6',
+              200: '#f4c4aa',
+              300: '#eca07a',
+              400: '#e07a4e',
+              500: '#C0582A',  // ← primary terracotta copper
+              600: '#A84D24',  // ← buttons
+              700: '#91421E',  // ← hover states
+              800: '#7A3719',
+              900: '#5C2912',  // ← dark backgrounds
+              950: '#3D1B0C',
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Open+Sans:wght@400;600;700;800&display=swap"
+    rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Open Sans', sans-serif;
+    }
+
+    .font-bebas {
+      font-family: 'Bebas Neue', sans-serif;
+    }
+  </style>
+</head>
+
+<body class="bg-white text-slate-900">
+  <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+
+</html>
